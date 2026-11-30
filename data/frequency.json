@@ -617,6 +617,12 @@
         14, 18, 19, 29, 40, 45
       ],
       "bonus_number": 1
+    },
+    "draw_1252": {
+      "winning_numbers": [
+        9, 19, 23, 28, 33, 44
+      ],
+      "bonus_number": 43
     }
   }
 }
