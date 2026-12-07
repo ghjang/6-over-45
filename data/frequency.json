@@ -623,6 +623,12 @@
         9, 19, 23, 28, 33, 44
       ],
       "bonus_number": 43
+    },
+    "draw_1253": {
+      "winning_numbers": [
+        6, 12, 16, 20, 32, 41
+      ],
+      "bonus_number": 18
     }
   }
 }
