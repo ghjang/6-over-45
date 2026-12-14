@@ -1,12 +1,12 @@
 {
-  "draw_number": "1253",
+  "draw_number": "1254",
   "winning_numbers": [
-    6,
-    12,
-    16,
-    20,
-    32,
-    41
+    24,
+    33,
+    36,
+    39,
+    41,
+    43
   ],
-  "bonus_number": 18
+  "bonus_number": 23
 }
