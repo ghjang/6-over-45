@@ -635,6 +635,12 @@
         24, 33, 36, 39, 41, 43
       ],
       "bonus_number": 23
+    },
+    "draw_1255": {
+      "winning_numbers": [
+        4, 14, 16, 23, 31, 45
+      ],
+      "bonus_number": 27
     }
   }
 }
